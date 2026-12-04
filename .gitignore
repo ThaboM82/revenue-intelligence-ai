@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Python Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database
+*.db
+*.sqlite3
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Node
+frontend/node_modules/
+
+# Coverage
+coverage/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Docker
+docker-data/
+
+# AWS
+.aws-sam/
+serverless/
+
+# LangSmith
+.langsmith/
+
+# Pinecone Local
+pinecone-data/
+
+# Secrets
+secrets/
+credentials/
+keys/
+
+# Temporary Files
+tmp/
+temp/
+
+# ML Artifacts
+artifacts/
+models/
+checkpoints/
+
+# SageMaker Artifacts
+sagemaker-output/
+
+# Mac
+.AppleDouble
+.LSOverride
